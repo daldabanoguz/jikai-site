@@ -1,21 +1,21 @@
 {
-  "big_list_at": "2026-11-27T14:59:44+00:00",
+  "big_list_at": "2026-12-05T14:17:11+00:00",
   "channels": {
     "@AniOneAsia": {
       "id": "UC0wNSTMWIL3qaorLx0jie6A",
-      "last_seen": "xFomkJ_pI4s",
+      "last_seen": "ngKbazH7LaE",
       "title": "Ani-One Asia",
       "uploads": "UU0wNSTMWIL3qaorLx0jie6A"
     },
     "@AniplexUSA": {
       "id": "UCDb0peSmF5rLX7BvuTcJfCw",
-      "last_seen": "PFkoUGISlp4",
+      "last_seen": "58oY4NlixjU",
       "title": "Aniplex USA",
       "uploads": "UUDb0peSmF5rLX7BvuTcJfCw"
     },
     "@Crunchyroll": {
       "id": "UC6pGDc4bFGD1_36IKv3FnYg",
-      "last_seen": "N0lxFE1n3tE",
+      "last_seen": "_OyZ2VhSQU8",
       "title": "Crunchyroll",
       "uploads": "UU6pGDc4bFGD1_36IKv3FnYg"
     },
@@ -27,13 +27,13 @@
     },
     "@MuseAsia": {
       "id": "UCGbshtvS9t-8CW11W7TooQg",
-      "last_seen": "OZyoda1KGAY",
+      "last_seen": "QcTLG_UgeAk",
       "title": "Muse Asia",
       "uploads": "UUGbshtvS9t-8CW11W7TooQg"
     },
     "@NetflixAnime": {
       "id": "UCBSs9x2KzSLhyyA9IKyt4YA",
-      "last_seen": "3Cucmh-mK24",
+      "last_seen": "TfFz5ZIsSoI",
       "title": "Netflix Anime",
       "uploads": "UUBSs9x2KzSLhyyA9IKyt4YA"
     },
@@ -45,13 +45,13 @@
     },
     "@tohoanimation": {
       "id": "UC14Yc2Qv92DMuyNRlHvpo2Q",
-      "last_seen": "yA5awrvixv4",
+      "last_seen": "VmIVUfUDH_s",
       "title": "TOHO animation チャンネル",
       "uploads": "UU14Yc2Qv92DMuyNRlHvpo2Q"
     },
     "@vizmedia": {
       "id": "UCV1da9peoqEwqr45bpTJsbQ",
-      "last_seen": "YzyJ6BX5fYo",
+      "last_seen": "wSsx3AjFUP4",
       "title": "vizmedia",
       "uploads": "UUV1da9peoqEwqr45bpTJsbQ"
     }
@@ -67541,6 +67541,18 @@
       "title": "Gals Can't Be Kind to Otaku!? | Official Trailer | Crunchyroll",
       "v": "FQwlxIgp0ME"
     },
+    "199597": {
+      "published": "2026-12-04T10:00:33Z",
+      "r": {
+        "b": [
+          "JP"
+        ]
+      },
+      "s": "museasia",
+      "score": 33,
+      "title": "《KINDERGARTEN WARS》 - PV 1",
+      "v": "Oiw_YV1dVaI"
+    },
     "199748": {
       "published": "2026-06-03T16:00:34Z",
       "r": {
@@ -79729,5 +79741,5 @@
       "v": "HLrPyzmgPe8"
     }
   },
-  "verified_at": "2026-11-27T14:59:44+00:00"
+  "verified_at": "2026-12-05T14:17:11+00:00"
 }
