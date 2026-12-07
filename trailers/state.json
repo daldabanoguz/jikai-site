@@ -3,19 +3,19 @@
   "channels": {
     "@AniOneAsia": {
       "id": "UC0wNSTMWIL3qaorLx0jie6A",
-      "last_seen": "bmNPY2EgNCg",
+      "last_seen": "57nUP4h8wKo",
       "title": "Ani-One Asia",
       "uploads": "UU0wNSTMWIL3qaorLx0jie6A"
     },
     "@AniplexUSA": {
       "id": "UCDb0peSmF5rLX7BvuTcJfCw",
-      "last_seen": "OAWbkkwthA0",
+      "last_seen": "wc3VCGr2bP4",
       "title": "Aniplex USA",
       "uploads": "UUDb0peSmF5rLX7BvuTcJfCw"
     },
     "@Crunchyroll": {
       "id": "UC6pGDc4bFGD1_36IKv3FnYg",
-      "last_seen": "eKtFEO8A9nU",
+      "last_seen": "OGkeFewGmB8",
       "title": "Crunchyroll",
       "uploads": "UU6pGDc4bFGD1_36IKv3FnYg"
     },
@@ -27,13 +27,13 @@
     },
     "@MuseAsia": {
       "id": "UCGbshtvS9t-8CW11W7TooQg",
-      "last_seen": "mV2JKUbp-nc",
+      "last_seen": "Hg-CwL1OLdA",
       "title": "Muse Asia",
       "uploads": "UUGbshtvS9t-8CW11W7TooQg"
     },
     "@NetflixAnime": {
       "id": "UCBSs9x2KzSLhyyA9IKyt4YA",
-      "last_seen": "dSfeyyoS1wU",
+      "last_seen": "lnOi28bR_1I",
       "title": "Netflix Anime",
       "uploads": "UUBSs9x2KzSLhyyA9IKyt4YA"
     },
@@ -45,13 +45,13 @@
     },
     "@tohoanimation": {
       "id": "UC14Yc2Qv92DMuyNRlHvpo2Q",
-      "last_seen": "VmIVUfUDH_s",
+      "last_seen": "RicHVslgi5s",
       "title": "TOHO animation チャンネル",
       "uploads": "UU14Yc2Qv92DMuyNRlHvpo2Q"
     },
     "@vizmedia": {
       "id": "UCV1da9peoqEwqr45bpTJsbQ",
-      "last_seen": "N27wsslisRY",
+      "last_seen": "TBkW_lh4-2E",
       "title": "vizmedia",
       "uploads": "UUV1da9peoqEwqr45bpTJsbQ"
     }
@@ -69169,6 +69169,23 @@
       "score": 54,
       "title": "Dragon Ball Super: Beerus | Official Trailer | Netflix Anime",
       "v": "i2iicVzWa5A"
+    },
+    "206874": {
+      "published": "2026-12-06T17:44:54Z",
+      "r": {
+        "b": [
+          "CN",
+          "HK",
+          "JP",
+          "KP",
+          "MO",
+          "TW"
+        ]
+      },
+      "s": "crunchyroll",
+      "score": 54,
+      "title": "Lord of Mysteries Season 2 | Official Trailer | Crunchyroll",
+      "v": "pm0sk3Mx1a0"
     },
     "20701": {
       "published": "2023-04-27T23:57:49Z",
