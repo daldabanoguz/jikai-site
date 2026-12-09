@@ -3125,6 +3125,72 @@
       "youtube_calls": {
         "playlistItems": 9
       }
+    },
+    {
+      "added": 1,
+      "anilist_list": "this and next season",
+      "anilist_requests": 5,
+      "anilist_retries": 0,
+      "anilist_seconds": 0.7,
+      "anime_titles": 213,
+      "changed": true,
+      "channels": {
+        "@AniOneAsia": {
+          "complete": true,
+          "new_videos": 8
+        },
+        "@AniplexUSA": {
+          "complete": true,
+          "new_videos": 2
+        },
+        "@Crunchyroll": {
+          "complete": true,
+          "new_videos": 14
+        },
+        "@CrunchyrollDubs": {
+          "complete": true,
+          "new_videos": 0
+        },
+        "@MuseAsia": {
+          "complete": true,
+          "new_videos": 18
+        },
+        "@NetflixAnime": {
+          "complete": true,
+          "new_videos": 4
+        },
+        "@gkidstv": {
+          "complete": true,
+          "new_videos": 0
+        },
+        "@tohoanimation": {
+          "complete": true,
+          "new_videos": 0
+        },
+        "@vizmedia": {
+          "complete": true,
+          "new_videos": 0
+        }
+      },
+      "dropped": 0,
+      "entries": 1659,
+      "file_bytes": 398215,
+      "file_gzip_bytes": 36585,
+      "kept": 0,
+      "mode": "incremental",
+      "pinned": 0,
+      "quota_left_today_est": 9990,
+      "quota_used": 10,
+      "seconds": 18.6,
+      "started": "2026-12-09T18:54:27+00:00",
+      "trailer_candidates": 1,
+      "uncertain": 0,
+      "upgraded": 0,
+      "videos_scanned": 46,
+      "youtube_calls": {
+        "playlistItems": 9,
+        "videos": 1
+      }
     }
   ]
 }

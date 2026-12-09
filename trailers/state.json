@@ -3,19 +3,19 @@
   "channels": {
     "@AniOneAsia": {
       "id": "UC0wNSTMWIL3qaorLx0jie6A",
-      "last_seen": "hQMujiAv3bg",
+      "last_seen": "LW0su7FSZwk",
       "title": "Ani-One Asia",
       "uploads": "UU0wNSTMWIL3qaorLx0jie6A"
     },
     "@AniplexUSA": {
       "id": "UCDb0peSmF5rLX7BvuTcJfCw",
-      "last_seen": "ufSQ8GKzJ68",
+      "last_seen": "wYyye8B1ja4",
       "title": "Aniplex USA",
       "uploads": "UUDb0peSmF5rLX7BvuTcJfCw"
     },
     "@Crunchyroll": {
       "id": "UC6pGDc4bFGD1_36IKv3FnYg",
-      "last_seen": "b8wiffMSemI",
+      "last_seen": "Gd-sLivGS6s",
       "title": "Crunchyroll",
       "uploads": "UU6pGDc4bFGD1_36IKv3FnYg"
     },
@@ -27,13 +27,13 @@
     },
     "@MuseAsia": {
       "id": "UCGbshtvS9t-8CW11W7TooQg",
-      "last_seen": "YqpXFH-rtNY",
+      "last_seen": "ICzip72NkaY",
       "title": "Muse Asia",
       "uploads": "UUGbshtvS9t-8CW11W7TooQg"
     },
     "@NetflixAnime": {
       "id": "UCBSs9x2KzSLhyyA9IKyt4YA",
-      "last_seen": "Df5mZO-EC20",
+      "last_seen": "RyspgTwY7MY",
       "title": "Netflix Anime",
       "uploads": "UUBSs9x2KzSLhyyA9IKyt4YA"
     },
@@ -45,7 +45,7 @@
     },
     "@tohoanimation": {
       "id": "UC14Yc2Qv92DMuyNRlHvpo2Q",
-      "last_seen": "ZtU0snM1_YQ",
+      "last_seen": "KrQpMmITA-w",
       "title": "TOHO animation チャンネル",
       "uploads": "UU14Yc2Qv92DMuyNRlHvpo2Q"
     },
@@ -67675,6 +67675,57 @@
       "score": 33,
       "title": "《The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You》 - Season 3 Teaser PV",
       "v": "dZ-wBaqHIwo"
+    },
+    "200929": {
+      "published": "2026-12-09T13:59:46Z",
+      "r": {
+        "b": [
+          "AE",
+          "AF",
+          "BH",
+          "BN",
+          "CN",
+          "CU",
+          "DZ",
+          "EG",
+          "HK",
+          "ID",
+          "IL",
+          "IQ",
+          "IR",
+          "JO",
+          "JP",
+          "KH",
+          "KP",
+          "KR",
+          "KW",
+          "LA",
+          "LB",
+          "LY",
+          "MA",
+          "MM",
+          "MN",
+          "MO",
+          "MY",
+          "OM",
+          "PH",
+          "QA",
+          "SD",
+          "SG",
+          "SY",
+          "TH",
+          "TN",
+          "TW",
+          "UA",
+          "VN",
+          "YE",
+          "ZA"
+        ]
+      },
+      "s": "crunchyroll",
+      "score": 54,
+      "title": "The Apothecary Diaries: The Late Lady’s Treasure | Official Trailer | Only in Theatres March 26",
+      "v": "mHyNNFpttJE"
     },
     "201817": {
       "published": "2026-04-06T01:30:00Z",
