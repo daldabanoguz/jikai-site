@@ -1,21 +1,21 @@
 {
-  "big_list_at": "2026-12-12T20:41:41+00:00",
+  "big_list_at": "2026-12-20T10:46:46+00:00",
   "channels": {
     "@AniOneAsia": {
       "id": "UC0wNSTMWIL3qaorLx0jie6A",
-      "last_seen": "4ae8RP-S77o",
+      "last_seen": "hcY7nRAvP9U",
       "title": "Ani-One Asia",
       "uploads": "UU0wNSTMWIL3qaorLx0jie6A"
     },
     "@AniplexUSA": {
       "id": "UCDb0peSmF5rLX7BvuTcJfCw",
-      "last_seen": "IUQjXuLsOf0",
+      "last_seen": "gm8Yiz7tAE8",
       "title": "Aniplex USA",
       "uploads": "UUDb0peSmF5rLX7BvuTcJfCw"
     },
     "@Crunchyroll": {
       "id": "UC6pGDc4bFGD1_36IKv3FnYg",
-      "last_seen": "h3oz5l1aq2I",
+      "last_seen": "8uDjTunNVtw",
       "title": "Crunchyroll",
       "uploads": "UU6pGDc4bFGD1_36IKv3FnYg"
     },
@@ -27,25 +27,25 @@
     },
     "@MuseAsia": {
       "id": "UCGbshtvS9t-8CW11W7TooQg",
-      "last_seen": "EjhFLPUvgpA",
+      "last_seen": "me9WCtjCs6Y",
       "title": "Muse Asia",
       "uploads": "UUGbshtvS9t-8CW11W7TooQg"
     },
     "@NetflixAnime": {
       "id": "UCBSs9x2KzSLhyyA9IKyt4YA",
-      "last_seen": "mk8ITK_xiuQ",
+      "last_seen": "otwykv7XT9w",
       "title": "Netflix Anime",
       "uploads": "UUBSs9x2KzSLhyyA9IKyt4YA"
     },
     "@gkidstv": {
       "id": "UCb9ME2w6Y_4jChUVlWdltVg",
-      "last_seen": "vg5HbNqO848",
+      "last_seen": "3pr639DHMTc",
       "title": "GKIDS Films",
       "uploads": "UUb9ME2w6Y_4jChUVlWdltVg"
     },
     "@tohoanimation": {
       "id": "UC14Yc2Qv92DMuyNRlHvpo2Q",
-      "last_seen": "CLBcMyp377c",
+      "last_seen": "S3iBRgoDH9g",
       "title": "TOHO animation チャンネル",
       "uploads": "UU14Yc2Qv92DMuyNRlHvpo2Q"
     },
@@ -64998,36 +64998,7 @@
       "published": "2026-07-03T21:12:02Z",
       "r": {
         "b": [
-          "AE",
-          "AF",
-          "BH",
-          "CN",
-          "CU",
-          "DZ",
-          "EG",
-          "HK",
-          "IL",
-          "IQ",
-          "IR",
-          "JO",
-          "JP",
-          "KP",
-          "KR",
-          "KW",
-          "LB",
-          "LY",
-          "MA",
-          "MN",
-          "MO",
-          "OM",
-          "QA",
-          "SD",
-          "SY",
-          "TN",
-          "TW",
-          "UA",
-          "YE",
-          "ZA"
+          "JP"
         ]
       },
       "s": "crunchyroll",
@@ -79938,5 +79909,5 @@
       "v": "HLrPyzmgPe8"
     }
   },
-  "verified_at": "2026-12-12T20:41:41+00:00"
+  "verified_at": "2026-12-20T10:46:46+00:00"
 }
