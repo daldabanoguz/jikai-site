@@ -3,7 +3,7 @@
   "channels": {
     "@AniOneAsia": {
       "id": "UC0wNSTMWIL3qaorLx0jie6A",
-      "last_seen": "8hSMkClD7sU",
+      "last_seen": "-9DOBWj5pGo",
       "title": "Ani-One Asia",
       "uploads": "UU0wNSTMWIL3qaorLx0jie6A"
     },
@@ -15,7 +15,7 @@
     },
     "@Crunchyroll": {
       "id": "UC6pGDc4bFGD1_36IKv3FnYg",
-      "last_seen": "iQR6ayjzrak",
+      "last_seen": "7bt_Iet-MsI",
       "title": "Crunchyroll",
       "uploads": "UU6pGDc4bFGD1_36IKv3FnYg"
     },
@@ -27,13 +27,13 @@
     },
     "@MuseAsia": {
       "id": "UCGbshtvS9t-8CW11W7TooQg",
-      "last_seen": "yBYj0p-eD6Y",
+      "last_seen": "qFwvjL7CXJo",
       "title": "Muse Asia",
       "uploads": "UUGbshtvS9t-8CW11W7TooQg"
     },
     "@NetflixAnime": {
       "id": "UCBSs9x2KzSLhyyA9IKyt4YA",
-      "last_seen": "9pBIg8_m0E8",
+      "last_seen": "AmPDz9bCK0M",
       "title": "Netflix Anime",
       "uploads": "UUBSs9x2KzSLhyyA9IKyt4YA"
     },
@@ -45,13 +45,13 @@
     },
     "@tohoanimation": {
       "id": "UC14Yc2Qv92DMuyNRlHvpo2Q",
-      "last_seen": "Qss7LxDMNeQ",
+      "last_seen": "3ulqQo4JeCE",
       "title": "TOHO animation チャンネル",
       "uploads": "UU14Yc2Qv92DMuyNRlHvpo2Q"
     },
     "@vizmedia": {
       "id": "UCV1da9peoqEwqr45bpTJsbQ",
-      "last_seen": "6Qo5gMyltwE",
+      "last_seen": "ul-Li68JcsA",
       "title": "vizmedia",
       "uploads": "UUV1da9peoqEwqr45bpTJsbQ"
     }
@@ -66819,6 +66819,18 @@
       "score": 54,
       "title": "Victoria of Many Faces | Official Trailer | Crunchyroll",
       "v": "2LotdklGqKA"
+    },
+    "198728": {
+      "published": "2026-12-22T09:15:07Z",
+      "r": {
+        "b": [
+          "JP"
+        ]
+      },
+      "s": "museasia",
+      "score": 33,
+      "title": "《Inherit the Winds》 - Teaser PV",
+      "v": "BUxHIPGELkE"
     },
     "199": {
       "published": "2023-11-23T22:00:15Z",
