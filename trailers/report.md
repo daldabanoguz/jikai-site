@@ -1,16 +1,16 @@
 # Trailers report
 
-Last run: 2026-12-28T14:10:56+00:00 (incremental, 21.3 s)
+Last run: 2026-12-29T13:28:47+00:00 (incremental, 21.3 s)
 
 | | |
 |---|---|
 | Trailers in trailers.json | 1666 (pinned 0) |
-| Added / upgraded / kept / dropped | 0 / 0 / 0 / 0 |
-| Videos scanned | 25 |
-| Trailer candidates | 0 |
-| AniList titles checked | 223: this and next season (6 requests, 1.0 s) |
-| YouTube quota used | 9 of 10000 per day |
-| trailers.json | 389.4 KB (35.9 KB compressed) |
+| Added / upgraded / kept / dropped | 0 / 1 / 1 / 0 |
+| Videos scanned | 29 |
+| Trailer candidates | 2 |
+| AniList titles checked | 224: this and next season (6 requests, 1.1 s) |
+| YouTube quota used | 10 of 10000 per day |
+| trailers.json | 389.2 KB (35.9 KB compressed) |
 
 ## Check these
 
